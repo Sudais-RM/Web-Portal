@@ -1,0 +1,44 @@
+:root {
+  --bg: #f4f6fb;
+  --panel: #ffffff;
+  --text: #172038;
+  --brand: #2f4ec9;
+  --border: #d8def0;
+}
+
+* { box-sizing: border-box; }
+body { margin: 0; font-family: Inter, Arial, sans-serif; background: var(--bg); color: var(--text); }
+header { background: #0f1a3d; color: white; padding: 1rem 1.2rem; }
+header h1 { margin: 0; font-size: 1.35rem; }
+.header-subtitle { margin: .35rem 0 .8rem 0; color: #cdd7ff; }
+
+nav { display: flex; gap: .6rem; flex-wrap: wrap; }
+nav button { background: transparent; border: 1px solid #7f92e0; color: white; padding: .42rem .75rem; border-radius: 6px; cursor: pointer; }
+
+main { max-width: 1100px; margin: 1rem auto; padding: 0 .8rem 1rem; }
+.panel { background: var(--panel); border: 1px solid var(--border); border-radius: 10px; padding: 1rem; margin-bottom: 1rem; }
+
+.grid { display: grid; gap: .8rem; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); }
+.card { border: 1px solid var(--border); border-radius: 8px; padding: .9rem; background: #fcfdff; }
+
+.stack label { display: block; margin-bottom: .8rem; }
+input, textarea, select { width: 100%; margin-top: .25rem; padding: .5rem; border: 1px solid #cdd5ee; border-radius: 6px; }
+textarea { min-height: 110px; }
+
+button.primary { background: var(--brand); color: white; border: none; border-radius: 6px; padding: .52rem .9rem; cursor: pointer; }
+button.secondary { background: #eef2ff; border: 1px solid #b8c5ff; color: #1e2f7f; border-radius: 6px; padding: .45rem .8rem; cursor: pointer; }
+
+.muted { color: #697699; font-size: .92rem; }
+.flash { background: #fff6da; border: 1px solid #edd37c; padding: .55rem .75rem; border-radius: 8px; margin-bottom: .8rem; }
+
+.inline { display: flex; gap: .7rem; align-items: end; flex-wrap: wrap; }
+.inline > label { min-width: 220px; flex: 1; }
+
+fieldset { border: 1px solid var(--border); border-radius: 8px; padding: .8rem .8rem .2rem; margin: 0 0 .9rem; }
+legend { padding: 0 .3rem; color: #22356b; }
+.toolbar { margin-bottom: .8rem; }
+
+ol { margin-top: .3rem; }
+
+ table { width: 100%; border-collapse: collapse; }
+th, td { border: 1px solid var(--border); padding: .45rem; text-align: left; vertical-align: top; }
